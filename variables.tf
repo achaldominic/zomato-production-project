@@ -15,3 +15,15 @@ variable "project_environment" {
   description = "my project environment"
   type        = string
 }
+
+variable "instance_type" {
+
+  description = "The type of instance"
+  type        = string
+}
+
+variable "instance_ami" {
+
+  description = "The ami of instance"
+  type        = string
+}
