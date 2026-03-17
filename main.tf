@@ -7,6 +7,7 @@ resource "aws_key_pair" "auth_key" {
   }
 }
 
+
 resource "aws_security_group" "webserver" {
 
   name        = "${var.project_name}-${var.project_environment}"
@@ -53,9 +54,6 @@ resource "aws_instance" "webserver" {
   vpc_security_group_ids = [aws_security_group.webserver.id]
   user_data              = file("setup.sh")
   tags = {
-
     "Name" = "${var.project_name}-${var.project_environment}-webserver"
-
   }
 }
-

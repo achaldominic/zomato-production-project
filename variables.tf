@@ -27,3 +27,15 @@ variable "instance_ami" {
   description = "The ami of instance"
   type        = string
 }
+
+
+
+
+
+
+
+
+
+
+
+
